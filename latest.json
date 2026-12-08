@@ -1,8 +1,8 @@
 {
-  "mobile": {
-    "version": "0.8.51",
-    "url": "https://github.com/ttttdiva/Hydrus_App/releases/download/v0.8.51/hydrus-app.apk",
-    "notes": "v0.8.51 release",
-    "date": "2026-11-15"
-  }
+    "mobile":  {
+                   "date":  "2026-12-09",
+                   "url":  "https://github.com/ttttdiva/Hydrus_App/releases/download/v0.8.52/hydrus-app.apk",
+                   "version":  "0.8.52",
+                   "notes":  "v0.8.52 release"
+               }
 }
